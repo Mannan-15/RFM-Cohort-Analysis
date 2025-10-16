@@ -2,7 +2,9 @@
 
 This project performs an in-depth analysis of the Online Retail dataset to segment customers into distinct groups. It combines cohort analysis, RFM (Recency, Frequency, Monetary) modeling, and unsupervised machine learning (K-Means clustering) to identify and understand different customer behaviors.
 
-![Retention Heatmap](https://via.placeholder.com/600x300.png?text=Add+your+retention+heatmap+or+cluster+plot+here!)
+<img width="1268" height="591" alt="image" src="https://github.com/user-attachments/assets/213707f4-7784-4058-8e74-3de6e6059c94" />
+
+
 
 ## Features
 
